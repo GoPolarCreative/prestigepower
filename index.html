@@ -1,0 +1,1386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prestige Power And Data | Electricians Sydney | Solar & Battery</title>
+  <meta name="description" content="Sydney's trusted electricians for residential, commercial, solar and battery installations. Family-run, 16 years experience. Call 0434 535 600 for a free quote.">
+  <meta property="og:title" content="Prestige Power And Data | Electricians Sydney">
+  <meta property="og:description" content="Electrical, data, solar and battery specialists in Sydney. 16 years experience. Free quotes. Call 0434 535 600.">
+  <meta property="og:image" content="REPLACE_WITH_ABSOLUTE_URL/og-image.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --red: #ee3342;
+      --red-dark: #cc2233;
+      --black: #111111;
+      --white: #FFFFFF;
+      --grey: #F5F5F5;
+      --grey-mid: #E0E0E0;
+      --text-muted: #666666;
+      --shadow: 0 8px 32px rgba(0,0,0,0.18);
+      --shadow-sm: 0 2px 12px rgba(0,0,0,0.10);
+      --radius: 12px;
+      --radius-sm: 8px;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      color: var(--black);
+      background: var(--white);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    /* ── UTILITY ── */
+    .container {
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 14px 28px;
+      border-radius: var(--radius-sm);
+      font-family: 'Poppins', sans-serif;
+      font-size: 0.95rem;
+      font-weight: 700;
+      cursor: pointer;
+      border: 2px solid transparent;
+      text-decoration: none;
+      transition: all 0.22s ease;
+      white-space: nowrap;
+    }
+    .btn-red {
+      background: var(--red);
+      color: var(--white);
+      border-color: var(--red);
+    }
+    .btn-red:hover {
+      background: var(--red-dark);
+      border-color: var(--red-dark);
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(232,35,42,0.35);
+    }
+    .btn-outline {
+      background: transparent;
+      color: var(--white);
+      border-color: var(--white);
+    }
+    .btn-outline:hover {
+      background: var(--white);
+      color: var(--black);
+      transform: translateY(-2px);
+    }
+    .section-label {
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--red);
+      margin-bottom: 12px;
+    }
+    .section-title {
+      font-size: clamp(1.8rem, 4vw, 2.6rem);
+      font-weight: 800;
+      line-height: 1.15;
+    }
+    .section-subtitle {
+      font-size: 1.05rem;
+      color: var(--text-muted);
+      margin-top: 10px;
+      line-height: 1.6;
+    }
+
+    /* ── PPD LOGO ── */
+    .ppd-logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+    }
+    .ppd-badge {
+      width: 42px;
+      height: 42px;
+      background: var(--red);
+      border-radius: 6px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .ppd-badge span {
+      color: var(--white);
+      font-size: 1rem;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      font-family: 'Poppins', sans-serif;
+      line-height: 1;
+    }
+    .ppd-name {
+      color: var(--white);
+      font-weight: 700;
+      font-size: 0.9rem;
+      line-height: 1.25;
+    }
+    .ppd-name small {
+      display: block;
+      font-size: 0.68rem;
+      font-weight: 400;
+      opacity: 0.6;
+    }
+
+    /* ── NAV ── */
+    #nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 1000;
+      background: var(--black);
+      transition: box-shadow 0.3s ease;
+    }
+    #nav.scrolled {
+      box-shadow: 0 2px 24px rgba(0,0,0,0.55);
+    }
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 68px;
+      gap: 20px;
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      list-style: none;
+    }
+    .nav-links a {
+      color: rgba(255,255,255,0.82);
+      text-decoration: none;
+      font-size: 0.88rem;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 6px;
+      transition: color 0.2s, background 0.2s;
+    }
+    .nav-links a:hover {
+      color: var(--white);
+      background: rgba(255,255,255,0.08);
+    }
+    .nav-cta {
+      font-size: 0.82rem !important;
+      padding: 10px 16px !important;
+    }
+    .hamburger {
+      display: none;
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 6px;
+      flex-direction: column;
+      gap: 5px;
+    }
+    .hamburger span {
+      display: block;
+      width: 24px;
+      height: 2px;
+      background: var(--white);
+      border-radius: 2px;
+      transition: all 0.3s ease;
+    }
+    .hamburger.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+    .hamburger.open span:nth-child(2) { opacity: 0; }
+    .hamburger.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+    .mobile-menu {
+      display: none;
+      background: #1a1a1a;
+      border-top: 1px solid rgba(255,255,255,0.07);
+    }
+    .mobile-menu.open { display: block; }
+    .mobile-menu ul {
+      list-style: none;
+      padding: 12px 20px 16px;
+    }
+    .mobile-menu ul li a {
+      display: block;
+      color: rgba(255,255,255,0.82);
+      text-decoration: none;
+      font-size: 0.95rem;
+      font-weight: 600;
+      padding: 13px 0;
+      border-bottom: 1px solid rgba(255,255,255,0.06);
+      transition: color 0.2s;
+    }
+    .mobile-menu ul li:last-child a { border-bottom: none; }
+    .mobile-menu ul li a:hover { color: var(--red); }
+    .mobile-menu-cta {
+      padding: 0 20px 20px;
+    }
+    .mobile-menu-cta .btn {
+      width: 100%;
+      justify-content: center;
+    }
+
+    /* ── HERO ── */
+    #hero {
+      background: var(--black);
+      padding: 120px 0 80px;
+      position: relative;
+      overflow: hidden;
+    }
+    #hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse at 70% 50%, rgba(232,35,42,0.09) 0%, transparent 65%);
+      pointer-events: none;
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 48px;
+      align-items: start;
+    }
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      background: rgba(232,35,42,0.14);
+      border: 1px solid rgba(232,35,42,0.32);
+      color: #ff6e73;
+      padding: 7px 16px;
+      border-radius: 100px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      margin-bottom: 22px;
+    }
+    .hero-h1 {
+      font-size: clamp(2.2rem, 6vw, 3.8rem);
+      font-weight: 800;
+      color: var(--white);
+      line-height: 1.08;
+      margin-bottom: 14px;
+    }
+    .hero-h1 span { color: var(--red); }
+    .hero-sub {
+      font-size: clamp(1rem, 2.5vw, 1.18rem);
+      color: rgba(255,255,255,0.72);
+      font-weight: 600;
+      margin-bottom: 16px;
+    }
+    .hero-body {
+      color: rgba(255,255,255,0.55);
+      font-size: 0.95rem;
+      line-height: 1.72;
+      max-width: 500px;
+      margin-bottom: 32px;
+    }
+    .hero-btns {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 32px;
+    }
+    .trust-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+    }
+    .trust-badge {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      color: rgba(255,255,255,0.72);
+      font-size: 0.82rem;
+      font-weight: 600;
+    }
+
+    /* Hero Form Card */
+    .hero-form-card {
+      background: var(--white);
+      border-radius: 16px;
+      box-shadow: 0 24px 64px rgba(0,0,0,0.45);
+      padding: 36px 32px;
+    }
+    .hero-form-card h3 {
+      font-size: 1.25rem;
+      font-weight: 800;
+      margin-bottom: 4px;
+      color: var(--black);
+    }
+    .hero-form-card > p {
+      font-size: 0.84rem;
+      color: var(--text-muted);
+      margin-bottom: 22px;
+    }
+
+    /* ── FORMS ── */
+    .form-group {
+      margin-bottom: 13px;
+    }
+    .form-group label {
+      display: block;
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: #555;
+      margin-bottom: 5px;
+      text-transform: uppercase;
+      letter-spacing: 0.055em;
+    }
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      padding: 11px 14px;
+      border: 1.5px solid var(--grey-mid);
+      border-radius: var(--radius-sm);
+      font-family: 'Poppins', sans-serif;
+      font-size: 0.88rem;
+      color: var(--black);
+      background: var(--white);
+      transition: border-color 0.2s, box-shadow 0.2s;
+      outline: none;
+      appearance: none;
+    }
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      border-color: var(--red);
+      box-shadow: 0 0 0 3px rgba(232,35,42,0.10);
+    }
+    .form-group select {
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%23666' stroke-width='2.5'%3E%3Cpolyline points='6 9 12 15 18 9'/%3E%3C/svg%3E");
+      background-repeat: no-repeat;
+      background-position: right 14px center;
+      padding-right: 38px;
+    }
+    .form-group textarea { resize: vertical; min-height: 90px; }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    .form-submit { width: 100%; justify-content: center; padding: 14px; font-size: 0.97rem; margin-top: 4px; }
+    .form-success {
+      display: none;
+      background: #d4edda;
+      color: #155724;
+      border: 1px solid #c3e6cb;
+      border-radius: var(--radius-sm);
+      padding: 13px 18px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      margin-top: 12px;
+      text-align: center;
+    }
+    .form-success.visible { display: block; }
+
+    /* ── SERVICES ── */
+    #services {
+      background: var(--grey);
+      padding: 88px 0 80px;
+    }
+    .services-header {
+      text-align: center;
+      margin-bottom: 52px;
+    }
+    .services-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+    }
+    .service-card {
+      background: var(--white);
+      border-radius: var(--radius);
+      padding: 30px 26px;
+      box-shadow: var(--shadow-sm);
+      border-top: 3px solid transparent;
+      transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+    }
+    .service-card:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow);
+      border-top-color: var(--red);
+    }
+    .service-icon {
+      width: 52px;
+      height: 52px;
+      background: rgba(232,35,42,0.08);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 18px;
+    }
+    .service-card h3 {
+      font-size: 1rem;
+      font-weight: 700;
+      margin-bottom: 8px;
+      color: var(--black);
+    }
+    .service-card p {
+      font-size: 0.86rem;
+      color: var(--text-muted);
+      line-height: 1.65;
+    }
+
+    /* ── WHY US ── */
+    #why {
+      background: var(--black);
+      padding: 88px 0;
+      position: relative;
+      overflow: hidden;
+    }
+    #why::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse at 30% 60%, rgba(232,35,42,0.07) 0%, transparent 60%);
+      pointer-events: none;
+    }
+    .why-header {
+      text-align: center;
+      margin-bottom: 52px;
+    }
+    .why-header .section-title { color: var(--white); }
+    .why-header .section-subtitle { color: rgba(255,255,255,0.5); }
+    .why-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+    }
+    .why-card {
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: var(--radius);
+      padding: 30px 26px;
+      transition: background 0.25s, border-color 0.25s, transform 0.25s;
+    }
+    .why-card:hover {
+      background: rgba(255,255,255,0.07);
+      border-color: rgba(232,35,42,0.35);
+      transform: translateY(-3px);
+    }
+    .why-card-icon {
+      width: 48px;
+      height: 48px;
+      background: var(--red);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 18px;
+    }
+    .why-card h3 {
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--white);
+      margin-bottom: 8px;
+    }
+    .why-card p {
+      font-size: 0.86rem;
+      color: rgba(255,255,255,0.52);
+      line-height: 1.65;
+    }
+
+    /* ── REVIEWS ── */
+    #reviews {
+      background: var(--white);
+      padding: 88px 0;
+    }
+    .reviews-header {
+      text-align: center;
+      margin-bottom: 52px;
+    }
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+      margin-bottom: 40px;
+    }
+    .review-card {
+      background: var(--grey);
+      border-radius: var(--radius);
+      padding: 30px 26px;
+      border-left: 4px solid var(--red);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+    .review-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow);
+    }
+    .stars {
+      display: flex;
+      gap: 3px;
+      margin-bottom: 14px;
+    }
+    .review-text {
+      font-size: 0.9rem;
+      color: #444;
+      line-height: 1.72;
+      margin-bottom: 18px;
+      font-style: italic;
+    }
+    .review-author {
+      font-size: 0.87rem;
+      font-weight: 700;
+      color: var(--black);
+    }
+    .reviews-cta {
+      text-align: center;
+    }
+
+    /* ── CONTACT ── */
+    #contact {
+      background: var(--black);
+      padding: 88px 0;
+      position: relative;
+      overflow: hidden;
+    }
+    #contact::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse at 80% 20%, rgba(232,35,42,0.07) 0%, transparent 60%);
+      pointer-events: none;
+    }
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 52px;
+    }
+    .contact-info .section-title { color: var(--white); }
+    .contact-info > p {
+      color: rgba(255,255,255,0.55);
+      margin: 14px 0 36px;
+      font-size: 0.95rem;
+      line-height: 1.7;
+    }
+    .contact-items { display: flex; flex-direction: column; gap: 18px; }
+    .contact-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+    }
+    .contact-item-icon {
+      width: 44px;
+      height: 44px;
+      background: rgba(232,35,42,0.14);
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .contact-item-text strong {
+      display: block;
+      color: var(--white);
+      font-size: 0.88rem;
+      font-weight: 700;
+      margin-bottom: 2px;
+    }
+    .contact-item-text span,
+    .contact-item-text a {
+      color: rgba(255,255,255,0.52);
+      font-size: 0.86rem;
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+    .contact-item-text a:hover { color: var(--red); }
+
+    .contact-form-card {
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(255,255,255,0.10);
+      border-radius: 16px;
+      padding: 36px 32px;
+    }
+    .contact-form-card h3 {
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: var(--white);
+      margin-bottom: 4px;
+    }
+    .contact-form-card > p {
+      font-size: 0.84rem;
+      color: rgba(255,255,255,0.45);
+      margin-bottom: 22px;
+    }
+    .contact-form-card .form-group label { color: rgba(255,255,255,0.58); }
+    .contact-form-card .form-group input,
+    .contact-form-card .form-group select,
+    .contact-form-card .form-group textarea {
+      background: rgba(255,255,255,0.06);
+      border-color: rgba(255,255,255,0.12);
+      color: var(--white);
+    }
+    .contact-form-card .form-group input::placeholder,
+    .contact-form-card .form-group textarea::placeholder { color: rgba(255,255,255,0.28); }
+    .contact-form-card .form-group select {
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%23aaa' stroke-width='2.5'%3E%3Cpolyline points='6 9 12 15 18 9'/%3E%3C/svg%3E");
+      background-repeat: no-repeat;
+      background-position: right 14px center;
+      color: rgba(255,255,255,0.7);
+    }
+    .contact-form-card .form-group select option { background: #1e1e1e; color: var(--white); }
+    .contact-form-card .form-group input:focus,
+    .contact-form-card .form-group select:focus,
+    .contact-form-card .form-group textarea:focus {
+      border-color: var(--red);
+      background: rgba(255,255,255,0.09);
+    }
+
+    /* ── FOOTER ── */
+    footer {
+      background: #0a0a0a;
+      border-top: 1px solid rgba(255,255,255,0.07);
+      padding: 60px 0 0;
+    }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 40px;
+      margin-bottom: 48px;
+    }
+    .footer-brand p {
+      color: rgba(255,255,255,0.42);
+      font-size: 0.84rem;
+      line-height: 1.65;
+      margin-top: 14px;
+      max-width: 290px;
+    }
+    .footer-links h4,
+    .footer-contact h4 {
+      color: var(--white);
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      margin-bottom: 16px;
+    }
+    .footer-links ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .footer-links ul li a {
+      color: rgba(255,255,255,0.48);
+      text-decoration: none;
+      font-size: 0.87rem;
+      transition: color 0.2s;
+    }
+    .footer-links ul li a:hover { color: var(--red); }
+    .footer-contact-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+    .footer-contact-item a {
+      color: rgba(255,255,255,0.48);
+      text-decoration: none;
+      font-size: 0.87rem;
+      transition: color 0.2s;
+    }
+    .footer-contact-item a:hover { color: var(--red); }
+    .footer-bar {
+      border-top: 1px solid rgba(255,255,255,0.07);
+      padding: 18px 0;
+      text-align: center;
+    }
+    .footer-bar p {
+      color: rgba(255,255,255,0.28);
+      font-size: 0.78rem;
+    }
+
+    /* ── RESPONSIVE ── */
+    @media (min-width: 600px) {
+      .services-grid { grid-template-columns: 1fr 1fr; }
+      .reviews-grid { grid-template-columns: 1fr 1fr; }
+    }
+
+    @media (min-width: 768px) {
+      .form-row { grid-template-columns: 1fr 1fr; }
+      .why-grid { grid-template-columns: 1fr 1fr; }
+      .footer-grid { grid-template-columns: 1.6fr 1fr 1fr; }
+    }
+
+    @media (min-width: 1024px) {
+      .hero-grid { grid-template-columns: 1fr 1fr; gap: 64px; }
+      .services-grid { grid-template-columns: repeat(3, 1fr); }
+      .why-grid { grid-template-columns: repeat(4, 1fr); }
+      .reviews-grid { grid-template-columns: repeat(3, 1fr); }
+      .contact-grid { grid-template-columns: 1fr 1.25fr; }
+      .hamburger { display: none !important; }
+      .mobile-menu { display: none !important; }
+    }
+
+    @media (max-width: 1023px) {
+      .nav-links { display: none; }
+      .hamburger { display: flex; }
+    }
+
+    @media (max-width: 599px) {
+      .form-row { grid-template-columns: 1fr; }
+      .hero-btns { flex-direction: column; }
+      .hero-btns .btn { width: 100%; justify-content: center; }
+      .hero-form-card { padding: 28px 22px; }
+      .contact-form-card { padding: 28px 22px; }
+    }
+
+    /* ── GALLERY ── */
+    .gallery-item {
+      border-radius: var(--radius);
+      overflow: hidden;
+      background: #1a1a1a;
+    }
+    .gallery-item img {
+      display: block;
+      width: 100%;
+      height: 280px;
+      object-fit: cover;
+      transition: transform 0.4s ease;
+    }
+    .gallery-item:hover img {
+      transform: scale(1.04);
+    }
+    @media (max-width: 768px) {
+      #gallery .gallery-grid {
+        grid-template-columns: repeat(2, 1fr) !important;
+      }
+    }
+
+    /* ── ANIMATIONS ── */
+    .fade-up {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity 0.55s ease, transform 0.55s ease;
+    }
+    .fade-up.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body>
+
+<!-- ══════════════════════════════
+     NAV
+══════════════════════════════ -->
+<nav id="nav">
+  <div class="container">
+    <div class="nav-inner">
+      <a href="#" class="ppd-logo" aria-label="Prestige Power And Data home">
+        <img src="/ppd-logo_Blocked.png" alt="Prestige Power And Data logo" style="height:42px;width:42px;border-radius:6px;object-fit:cover;flex-shrink:0;">
+        <div class="ppd-name">
+          Prestige Power And Data
+          <small>Sydney Electricians</small>
+        </div>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#services">Services</a></li>
+        <li><a href="#why">About</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li>
+          <a href="tel:0434535600" class="btn btn-red nav-cta">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.56 13.5a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.48 2.68h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 10.1a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            Call Now — 0434 535 600
+          </a>
+        </li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#services" class="mobile-nav-link">Services</a></li>
+      <li><a href="#why" class="mobile-nav-link">About</a></li>
+      <li><a href="#reviews" class="mobile-nav-link">Reviews</a></li>
+      <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
+    </ul>
+    <div class="mobile-menu-cta">
+      <a href="tel:0434535600" class="btn btn-red">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.56 13.5a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.48 2.68h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 10.1a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        Call Now — 0434 535 600
+      </a>
+    </div>
+  </div>
+</nav>
+
+<!-- ══════════════════════════════
+     HERO
+══════════════════════════════ -->
+<section id="hero">
+  <div class="container">
+    <div class="hero-grid">
+
+      <!-- Left column -->
+      <div class="hero-content fade-up">
+        <div class="hero-badge">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+          Sydney's #1 Electrical &amp; Solar Team
+        </div>
+        <h1 class="hero-h1">Sydney <span>Prestige</span><br>Electrical Services</h1>
+        <p class="hero-sub">Electrical Data Solar Battery — Powering Today. Backing Up Tomorrow.</p>
+        <p class="hero-body">Family owned and operated for 16 years, delivering quality electrical solutions with pride, precision, and customer satisfaction at the heart of every job.</p>
+        <div class="hero-btns">
+          <a href="#contact" class="btn btn-red">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            Get a Free Quote
+          </a>
+          <a href="tel:0434535600" class="btn btn-outline">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.56 13.5a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.48 2.68h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 10.1a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            Call 0434 535 600
+          </a>
+        </div>
+        <div class="trust-badges">
+          <div class="trust-badge">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#ee3342" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            16 Years Experience
+          </div>
+          <div class="trust-badge">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#ee3342" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            Same-Day Service
+          </div>
+          <div class="trust-badge">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#ee3342" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            Free Quotes
+          </div>
+        </div>
+      </div>
+
+      <!-- Right column: Form card -->
+      <div class="fade-up" style="transition-delay:0.15s">
+        <div class="hero-form-card">
+          <h3>Get Your Free Quote</h3>
+          <p>We'll get back to you within the hour.</p>
+          <form id="heroForm">
+            <input type="hidden" name="access_key" value="0813f0fc-33f8-4e91-a5ec-2d88766bf2d9">
+            <input type="hidden" name="subject" value="New Enquiry - Prestige Power And Data">
+            <input type="checkbox" name="botcheck" style="display:none">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="h-name">Full Name *</label>
+                <input type="text" id="h-name" name="name" placeholder="John Smith" required>
+              </div>
+              <div class="form-group">
+                <label for="h-phone">Phone *</label>
+                <input type="tel" id="h-phone" name="phone" placeholder="04XX XXX XXX" required>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="h-email">Email Address *</label>
+              <input type="email" id="h-email" name="email" placeholder="john@example.com" required>
+            </div>
+            <div class="form-group">
+              <label for="h-service">Service Required *</label>
+              <select id="h-service" name="service" required>
+                <option value="" disabled selected>Select a service...</option>
+                <option>Residential Electrical</option>
+                <option>Commercial Electrical</option>
+                <option>Data &amp; Communications</option>
+                <option>Solar Installation</option>
+                <option>Battery Storage</option>
+                <option>Emergency</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="h-message">Message (optional)</label>
+              <textarea id="h-message" name="message" placeholder="Tell us about your project..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-red form-submit">Send Enquiry &rarr;</button>
+            <div class="form-success" id="heroSuccess">Thanks! We'll be in touch shortly.</div>
+          </form>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Diagonal divider: hero → services -->
+<div style="background:var(--black);line-height:0;overflow:hidden;">
+  <svg viewBox="0 0 1440 56" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" style="display:block;width:100%;height:56px;">
+    <polygon points="0,0 1440,0 1440,0 0,56" fill="#F5F5F5"/>
+  </svg>
+</div>
+
+<!-- ══════════════════════════════
+     SERVICES
+══════════════════════════════ -->
+<section id="services">
+  <div class="container">
+    <div class="services-header fade-up">
+      <div class="section-label">Our Services</div>
+      <h2 class="section-title">What We Do</h2>
+      <p class="section-subtitle">Full electrical, data, solar and battery solutions across Sydney</p>
+    </div>
+    <div class="services-grid">
+
+      <div class="service-card fade-up">
+        <div class="service-icon">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#ee3342" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+            <polyline points="9 22 9 12 15 12 15 22"/>
+          </svg>
+        </div>
+        <h3>Residential Electrical</h3>
+        <p>From powerpoints to full rewires — reliable electrical work for Sydney homes, done clean and on time.</p>
+      </div>
+
+      <div class="service-card fade-up" style="transition-delay:0.07s">
+        <div class="service-icon">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#ee3342" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="3" width="20" height="14" rx="2"/>
+            <line x1="8" y1="21" x2="16" y2="21"/>
+            <line x1="12" y1="17" x2="12" y2="21"/>
+            <line x1="9" y1="9" x2="9" y2="13"/>
+            <line x1="12" y1="7" x2="12" y2="13"/>
+            <line x1="15" y1="11" x2="15" y2="13"/>
+          </svg>
+        </div>
+        <h3>Commercial Electrical</h3>
+        <p>Switchboards, fit-outs, lighting and more. We handle commercial jobs of all sizes with minimal disruption.</p>
+      </div>
+
+      <div class="service-card fade-up" style="transition-delay:0.14s">
+        <div class="service-icon">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#ee3342" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="2" width="20" height="8" rx="2"/>
+            <rect x="2" y="14" width="20" height="8" rx="2"/>
+            <line x1="6" y1="6" x2="6.01" y2="6"/>
+            <line x1="6" y1="18" x2="6.01" y2="18"/>
+            <path d="M12 10v4M8 12h8"/>
+          </svg>
+        </div>
+        <h3>Data &amp; Communications</h3>
+        <p>Cat6 cabling, NBN, TV points, home networking. Tidy, structured data solutions for homes and businesses.</p>
+      </div>
+
+      <div class="service-card fade-up" style="transition-delay:0.07s">
+        <div class="service-icon">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#ee3342" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="5"/>
+            <line x1="12" y1="1" x2="12" y2="3"/>
+            <line x1="12" y1="21" x2="12" y2="23"/>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+            <line x1="1" y1="12" x2="3" y2="12"/>
+            <line x1="21" y1="12" x2="23" y2="12"/>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+          </svg>
+        </div>
+        <h3>Solar Installation</h3>
+        <p>Quality solar panel installations to reduce your energy bills. We assess, design and install systems tailored to your property.</p>
+      </div>
+
+      <div class="service-card fade-up" style="transition-delay:0.14s">
+        <div class="service-icon">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#ee3342" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="7" width="18" height="11" rx="2"/>
+            <path d="M22 11v3"/>
+            <line x1="7" y1="12.5" x2="10" y2="12.5"/>
+            <line x1="8.5" y1="11" x2="8.5" y2="14"/>
+          </svg>
+        </div>
+        <h3>Battery Storage</h3>
+        <p>Pair your solar with battery storage and take control of your energy. Powerwall and hybrid system installations.</p>
+      </div>
+
+      <div class="service-card fade-up" style="transition-delay:0.21s">
+        <div class="service-icon">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#ee3342" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
+          </svg>
+        </div>
+        <h3>Emergency Electrical</h3>
+        <p>Electrical emergency? We offer same-day and emergency callouts across Sydney. Don't leave it — call us now.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Diagonal divider: services → why -->
+<div style="background:var(--grey);line-height:0;overflow:hidden;">
+  <svg viewBox="0 0 1440 56" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" style="display:block;width:100%;height:56px;">
+    <polygon points="0,56 1440,0 1440,56" fill="#111111"/>
+  </svg>
+</div>
+
+<!-- ══════════════════════════════
+     WHY CHOOSE US
+══════════════════════════════ -->
+<section id="why">
+  <div class="container">
+    <div class="why-header fade-up">
+      <div class="section-label">Why Choose Us</div>
+      <h2 class="section-title">Why Sydney Trusts<br>Prestige Power And Data</h2>
+    </div>
+    <div class="why-grid">
+
+      <div class="why-card fade-up">
+        <div class="why-card-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10"/>
+            <polyline points="12 6 12 12 16 14"/>
+          </svg>
+        </div>
+        <h3>16 Years Experience</h3>
+        <p>Family-run since the beginning. We've built our reputation on consistent, high-quality workmanship.</p>
+      </div>
+
+      <div class="why-card fade-up" style="transition-delay:0.08s">
+        <div class="why-card-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+          </svg>
+        </div>
+        <h3>Prestige Workmanship</h3>
+        <p>We don't just get the job done — we get it done right. Clean installs, tidy finishes, every time.</p>
+      </div>
+
+      <div class="why-card fade-up" style="transition-delay:0.16s">
+        <div class="why-card-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
+          </svg>
+        </div>
+        <h3>Same-Day Service</h3>
+        <p>When you need an electrician fast, we're ready. Emergency and same-day callouts available across Sydney.</p>
+      </div>
+
+      <div class="why-card fade-up" style="transition-delay:0.24s">
+        <div class="why-card-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+          </svg>
+        </div>
+        <h3>Customer Satisfaction</h3>
+        <p>Our customers come back because we care. Honest advice, fair pricing, and work you can be proud of.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════
+     GALLERY
+══════════════════════════════ -->
+<section id="gallery" style="background:var(--white);padding:88px 0;">
+  <div class="container">
+    <div class="fade-up" style="text-align:center;margin-bottom:52px;">
+      <div class="section-label">Our Work</div>
+      <h2 class="section-title">Recent Projects</h2>
+      <p class="section-subtitle">A snapshot of our electrical, solar and battery installations across Sydney</p>
+    </div>
+    <div class="gallery-grid" style="display:grid;grid-template-columns:repeat(4,1fr);gap:16px;">
+      <div class="gallery-item fade-up"><img src="/IMG-20260413-WA0239.jpg" alt="PPD electrical installation"></div>
+      <div class="gallery-item fade-up" style="transition-delay:0.06s"><img src="/Screenshot_20260513_104658_Instagram.jpg" alt="PPD solar installation"></div>
+      <div class="gallery-item fade-up" style="transition-delay:0.12s"><img src="/Screenshot_20260513_104739_Instagram.jpg" alt="PPD workmanship"></div>
+      <div class="gallery-item fade-up" style="transition-delay:0.18s"><img src="/Screenshot_20260513_113807_Gallery.jpg" alt="PPD project"></div>
+      <div class="gallery-item fade-up" style="transition-delay:0.24s"><img src="/20240531_113243.jpg" alt="PPD installation"></div>
+      <div class="gallery-item fade-up" style="transition-delay:0.30s"><img src="/IMG-20260409-WA0195.jpg" alt="PPD battery installation"></div>
+      <div class="gallery-item fade-up" style="transition-delay:0.36s"><img src="/20240531_113756.jpg" alt="PPD lighting installation"></div>
+      <div class="gallery-item fade-up" style="transition-delay:0.42s"><img src="/file_00000000abf47209b637c47b8d3aac3e.png" alt="PPD renovation electrical"></div>
+    </div>
+  </div>
+</section>
+
+<!-- Diagonal divider: gallery → reviews -->
+<div style="background:var(--white);line-height:0;overflow:hidden;">
+  <svg viewBox="0 0 1440 56" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" style="display:block;width:100%;height:56px;">
+    <polygon points="0,0 1440,56 1440,0" fill="#111111"/>
+  </svg>
+</div>
+
+
+<!-- ══════════════════════════════
+     REVIEWS
+══════════════════════════════ -->
+<section id="reviews">
+  <div class="container">
+    <div class="reviews-header fade-up">
+      <div class="section-label">Customer Reviews</div>
+      <h2 class="section-title">What Our Customers Say</h2>
+      <p class="section-subtitle">Trusted by Sydney homeowners and businesses</p>
+    </div>
+    <div class="reviews-grid">
+
+      <div class="review-card fade-up">
+        <div class="stars">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="#ee3342"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="#ee3342"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="#ee3342"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="#ee3342"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="#ee3342"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        </div>
+        <p class="review-text">"Thank you to Ayman & the team at Prestige Power Data they did all the lights throughout our house including outside and we absolutely love it! the house looks soo much better we highly recommend Aymen & the team they were super professional, they came prompt on time, advised us on what options were best for us and would highly recommend them to anyone"</p>
+        <div class="review-author">Ali I. &mdash; Stanmore</div>
+      </div>
+
+      <div class="review-card fade-up" style="transition-delay:0.1s">
+        <div class="stars">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="#ee3342"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="#ee3342"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="#ee3342"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="#ee3342"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="#ee3342"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        </div>
+        <p class="review-text">"Ayman came around on a weekend to ensure the job got finished on time. Excellent service."</p>
+        <div class="review-author">Derek S. &mdash; Bondi</div>
+      </div>
+
+      <div class="review-card fade-up" style="transition-delay:0.2s">
+        <div class="stars">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="#ee3342"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="#ee3342"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="#ee3342"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="#ee3342"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="#ee3342"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        </div>
+        <p class="review-text">"Great service and care. Honest, reliable and flexible. Great value. I would definitively recommend them. Will use them again. We had a FoxESS battery installed which we are now noticing a huge saving."</p>
+        <div class="review-author">Olga P. &mdash; Penrith</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+<!-- ══════════════════════════════
+     CONTACT
+══════════════════════════════ -->
+<section id="contact">
+  <div class="container">
+    <div class="contact-grid">
+
+      <!-- Left: info -->
+      <div class="contact-info fade-up">
+        <div class="section-label">Get In Touch</div>
+        <h2 class="section-title">Let's Talk About<br>Your Project</h2>
+        <p>Ready to get started? Contact us today for a free quote. We service Sydney and all surrounding suburbs.</p>
+        <div class="contact-items">
+          <div class="contact-item">
+            <div class="contact-item-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#ee3342" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.56 13.5a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.48 2.68h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 10.1a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </div>
+            <div class="contact-item-text">
+              <strong>Phone</strong>
+              <a href="tel:0434535600">0434 535 600</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#ee3342" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </div>
+            <div class="contact-item-text">
+              <strong>Email</strong>
+              <a href="mailto:Ayman@prestigepowerdata.com.au">Ayman@prestigepowerdata.com.au</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#ee3342" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div class="contact-item-text">
+              <strong>Service Area</strong>
+              <span>New South Wales</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: Form -->
+      <div class="fade-up" style="transition-delay:0.15s">
+        <div class="contact-form-card">
+          <h3>Get Your Free Quote</h3>
+          <p>Fill in your details and we'll be in touch promptly.</p>
+          <form id="contactForm">
+            <input type="hidden" name="access_key" value="0813f0fc-33f8-4e91-a5ec-2d88766bf2d9">
+            <input type="hidden" name="subject" value="New Enquiry - Prestige Power And Data">
+            <input type="checkbox" name="botcheck" style="display:none">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="c-name">Full Name *</label>
+                <input type="text" id="c-name" name="name" placeholder="John Smith" required>
+              </div>
+              <div class="form-group">
+                <label for="c-phone">Phone *</label>
+                <input type="tel" id="c-phone" name="phone" placeholder="04XX XXX XXX" required>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="c-email">Email Address *</label>
+              <input type="email" id="c-email" name="email" placeholder="john@example.com" required>
+            </div>
+            <div class="form-group">
+              <label for="c-service">Service Required *</label>
+              <select id="c-service" name="service" required>
+                <option value="" disabled selected>Select a service...</option>
+                <option>Residential Electrical</option>
+                <option>Commercial Electrical</option>
+                <option>Data &amp; Communications</option>
+                <option>Solar Installation</option>
+                <option>Battery Storage</option>
+                <option>Emergency</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="c-message">Message (optional)</label>
+              <textarea id="c-message" name="message" placeholder="Tell us about your project..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-red form-submit">Send Enquiry &rarr;</button>
+            <div class="form-success" id="contactSuccess">Thanks! We'll be in touch shortly.</div>
+          </form>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════
+     FOOTER
+══════════════════════════════ -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+
+      <div class="footer-brand">
+        <a href="#" class="ppd-logo">
+          <img src="/ppd-logo_Blocked.png" alt="Prestige Power And Data logo" style="height:42px;width:42px;border-radius:6px;object-fit:cover;flex-shrink:0;">
+          <div class="ppd-name">Prestige Power And Data</div>
+        </a>
+        <p>Sydney's trusted electrical, data, solar and battery specialists. Serving Sydney and surrounding suburbs with 16 years of prestige workmanship.</p>
+        <div style="display:flex;gap:12px;margin-top:12px;">
+          <a href="https://www.instagram.com/prestigepower_/" target="_blank" rel="noopener noreferrer" style="display:flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:8px;background:rgba(255,255,255,0.08);color:#ccc;transition:background 0.2s,color 0.2s;" onmouseover="this.style.background='#ee3342';this.style.color='#fff'" onmouseout="this.style.background='rgba(255,255,255,0.08)';this.style.color='#ccc'" aria-label="Instagram">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a>
+          <a href="https://www.facebook.com/prestigepoweranddata/" target="_blank" rel="noopener noreferrer" style="display:flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:8px;background:rgba(255,255,255,0.08);color:#ccc;transition:background 0.2s,color 0.2s;" onmouseover="this.style.background='#ee3342';this.style.color='#fff'" onmouseout="this.style.background='rgba(255,255,255,0.08)';this.style.color='#ccc'" aria-label="Facebook">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#why">About</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-contact">
+        <h4>Contact</h4>
+        <div class="footer-contact-item">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#ee3342" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.56 13.5a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.48 2.68h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 10.1a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          <a href="tel:0434535600">0434 535 600</a>
+        </div>
+        <div class="footer-contact-item">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#ee3342" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          <a href="mailto:Ayman@prestigepowerdata.com.au">Ayman@prestigepowerdata.com.au</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+  <div class="footer-bar">
+    <div class="container">
+      <p>© 2025 Prestige Power And Data. All rights reserved. | Sydney, NSW</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Nav scroll shadow
+  const nav = document.getElementById('nav');
+  window.addEventListener('scroll', () => {
+    nav.classList.toggle('scrolled', window.scrollY > 20);
+  }, { passive: true });
+
+  // Hamburger toggle
+  const hamburger = document.getElementById('hamburger');
+  const mobileMenu = document.getElementById('mobileMenu');
+  hamburger.addEventListener('click', () => {
+    const isOpen = hamburger.classList.toggle('open');
+    mobileMenu.classList.toggle('open', isOpen);
+  });
+  document.querySelectorAll('.mobile-nav-link').forEach(link => {
+    link.addEventListener('click', () => {
+      hamburger.classList.remove('open');
+      mobileMenu.classList.remove('open');
+    });
+  });
+
+  // Scroll-triggered fade-up animations
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.classList.add('visible');
+        observer.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.1 });
+  document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+
+  // Web3Forms submission
+  async function handleFormSubmit(form, successId) {
+    const btn = form.querySelector('button[type="submit"]');
+    const successEl = document.getElementById(successId);
+    const originalText = btn.innerHTML;
+
+    btn.disabled = true;
+    btn.innerHTML = 'Sending...';
+
+    try {
+      const res = await fetch('https://api.web3forms.com/submit', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+        body: JSON.stringify(Object.fromEntries(new FormData(form)))
+      });
+      const json = await res.json();
+      if (json.success) {
+        form.reset();
+        successEl.classList.add('visible');
+        setTimeout(() => successEl.classList.remove('visible'), 6000);
+      } else {
+        alert('Something went wrong. Please try again or call us on 0434 535 600.');
+      }
+    } catch {
+      alert('Unable to send. Please call us on 0434 535 600.');
+    } finally {
+      btn.disabled = false;
+      btn.innerHTML = originalText;
+    }
+  }
+
+  document.getElementById('heroForm').addEventListener('submit', function(e) {
+    e.preventDefault();
+    handleFormSubmit(this, 'heroSuccess');
+  });
+
+  document.getElementById('contactForm').addEventListener('submit', function(e) {
+    e.preventDefault();
+    handleFormSubmit(this, 'contactSuccess');
+  });
+</script>
+</body>
+</html>
